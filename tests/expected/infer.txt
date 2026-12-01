@@ -1,0 +1,8 @@
+(a -> a)
+((a -> b) -> ((c -> a) -> (c -> b)))
+int
+(error infinite-type)
+((a -> b) -> ((list a) -> (list b)))
+((a -> (b -> b)) -> (b -> ((list a) -> b)))
+(error (mismatch int bool))
+(a -> a)

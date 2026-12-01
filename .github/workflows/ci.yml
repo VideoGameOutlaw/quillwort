@@ -1,0 +1,38 @@
+name: ci
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-14]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: make -j4
+      - run: python3 tests/run.py --qw build/quillwort --quick
+  sanitize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ASAN_OPTIONS: detect_leaks=0
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: make -j4 CFLAGS="-O1 -g -fsanitize=address,undefined -fno-sanitize-recover=undefined"
+      - run: python3 tests/run.py --qw build/quillwort --quick conformance programs
+  cmake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -B build && cmake --build build -j4
+      - run: python3 tests/run.py --qw build/quillwort --quick programs

@@ -1,0 +1,20 @@
+;;; Spectral norm of the infinite matrix 1/((i+j)(i+j+1)/2+i+1).
+(import (scheme base) (scheme inexact) (scheme write))
+(define (a i j) (/ 1.0 (inexact (+ (quotient (* (+ i j) (+ i j 1)) 2) i 1))))
+(define (mul-av n v out)
+  (do ((i 0 (+ i 1))) ((= i n))
+    (vector-set! out i
+      (let loop ((j 0) (s 0.0)) (if (= j n) s (loop (+ j 1) (+ s (* (a i j) (vector-ref v j)))))))))
+(define (mul-atv n v out)
+  (do ((i 0 (+ i 1))) ((= i n))
+    (vector-set! out i
+      (let loop ((j 0) (s 0.0)) (if (= j n) s (loop (+ j 1) (+ s (* (a j i) (vector-ref v j)))))))))
+(define (norm n)
+  (define u (make-vector n 1.0)) (define v (make-vector n 0.0)) (define t (make-vector n 0.0))
+  (do ((k 0 (+ k 1))) ((= k 10))
+    (mul-av n u t) (mul-atv n t v) (mul-av n v t) (mul-atv n t u))
+  (let loop ((i 0) (vbv 0.0) (vv 0.0))
+    (if (= i n) (sqrt (/ vbv vv))
+        (loop (+ i 1) (+ vbv (* (vector-ref u i) (vector-ref v i))) (+ vv (* (vector-ref v i) (vector-ref v i)))))))
+(define size 100)
+(write (norm size)) (newline)

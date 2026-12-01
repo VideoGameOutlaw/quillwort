@@ -1,0 +1,8 @@
+(* 2 x) #t
+(* 5 (expt x 4)) #t
+(+ (* 6 x) 2) #t
+(* 2 (cos (* 2 x))) #t
+(* (exp (* x x)) (* 2 x)) #t
+(/ (- (* (cos x) x) (sin x)) (expt x 2)) #t
+(/ (* 2 x) (+ 1 (* x x))) #t
+(+ (* (exp x) (cos x)) (* (exp x) (* -1 (sin x)))) #t

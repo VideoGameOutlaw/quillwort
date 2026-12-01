@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1482" font-family="Georgia, serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#26323a"/></marker></defs>
+<rect width="1240" height="1482" fill="#fbf7f0"/>
+<text x="40" y="58" font-size="34" fill="#26323a">Quillwort</text>
+<text x="206" y="58" font-size="17" fill="#6b7780">from source text to native code, and back when a guess fails</text>
+<rect x="40" y="90" width="200" height="118" rx="5" fill="#dfeadb" stroke="#26323a" stroke-width="1.3"/>
+<text x="54" y="115" font-size="17" fill="#26323a">Reader</text>
+<text x="54" y="137" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">UTF-8, datum labels</text>
+<text x="54" y="154" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">numbers read exactly</text>
+<text x="54" y="171" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">line and column</text>
+<text x="54" y="188" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">on every pair</text>
+<rect x="300" y="90" width="250" height="118" rx="5" fill="#dfeadb" stroke="#26323a" stroke-width="1.3"/>
+<text x="314" y="115" font-size="17" fill="#26323a">Expander</text>
+<text x="314" y="137" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">sets of scopes</text>
+<text x="314" y="154" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">syntax-rules</text>
+<text x="314" y="171" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">libraries</text>
+<text x="314" y="188" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">letrec* to fix groups</text>
+<rect x="610" y="90" width="270" height="118" rx="5" fill="#dfeadb" stroke="#26323a" stroke-width="1.3"/>
+<text x="624" y="115" font-size="17" fill="#26323a">Core optimiser</text>
+<text x="624" y="137" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">inlining, propagation</text>
+<text x="624" y="154" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">loops by contification</text>
+<text x="624" y="171" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">lambda lifting</text>
+<text x="624" y="188" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">flat and shared closures</text>
+<rect x="940" y="90" width="260" height="118" rx="5" fill="#f4ead0" stroke="#26323a" stroke-width="1.3"/>
+<text x="954" y="115" font-size="17" fill="#26323a">Register bytecode</text>
+<text x="954" y="137" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">frame slots = registers</text>
+<text x="954" y="154" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">8 bytes an instruction</text>
+<text x="954" y="171" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">liveness = stack maps</text>
+<text x="954" y="188" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">type feedback bytes</text>
+<path d="M240 149H296" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M550 149H606" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M880 149H936" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="290" width="330" height="118" rx="5" fill="#f3ddd5" stroke="#26323a" stroke-width="1.3"/>
+<text x="54" y="315" font-size="17" fill="#26323a">Native tier (x86-64)</text>
+<text x="54" y="337" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">type inference from feedback</text>
+<text x="54" y="354" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">unboxed flonum webs</text>
+<text x="54" y="371" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">linear scan, own encoder</text>
+<text x="54" y="388" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">W^X pages, OSR at loop headers</text>
+<rect x="455" y="290" width="330" height="118" rx="5" fill="#f4ead0" stroke="#26323a" stroke-width="1.3"/>
+<text x="469" y="315" font-size="17" fill="#26323a">Interpreter</text>
+<text x="469" y="337" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">every platform, every construct</text>
+<text x="469" y="354" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">records operand types</text>
+<text x="469" y="371" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">all returns and errors</text>
+<text x="469" y="388" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">land here</text>
+<rect x="870" y="290" width="330" height="118" rx="5" fill="#e7e0ee" stroke="#26323a" stroke-width="1.3"/>
+<text x="884" y="315" font-size="17" fill="#26323a">Numeric tower</text>
+<text x="884" y="337" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">fixnum, bignum, ratio, flonum, complex</text>
+<text x="884" y="354" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">Karatsuba, Toom-3, NTT</text>
+<text x="884" y="371" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">Burnikel-Ziegler division</text>
+<text x="884" y="388" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">shortest printing (Schubfach)</text>
+<path d="M1070 208V248H620V286" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="850" y="241" font-size="12.5" font-style="italic" fill="#6b7780" text-anchor="middle">compile</text>
+<path d="M455 325H374" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="412" y="317" font-size="12.5" font-style="italic" fill="#6b7780" text-anchor="middle">hot</text>
+<path d="M370 375H451" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="412" y="393" font-size="12.5" font-style="italic" fill="#6b7780" text-anchor="middle">deopt</text>
+<path d="M785 349H866" fill="none" stroke="#26323a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="440" width="560" height="84" rx="5" fill="#dbe7ee" stroke="#26323a" stroke-width="1.3"/>
+<text x="54" y="465" font-size="17" fill="#26323a">Segmented stack</text>
+<text x="54" y="487" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">capture: hand the segment over, copy nothing</text>
+<text x="54" y="504" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">return: copy one frame back; one-shot: switch segments</text>
+<rect x="640" y="440" width="560" height="84" rx="5" fill="#dbe7ee" stroke="#26323a" stroke-width="1.3"/>
+<text x="654" y="465" font-size="17" fill="#26323a">Generational heap</text>
+<text x="654" y="487" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">bump nursery, copied into a mark-region old space</text>
+<text x="654" y="504" font-size="12.5" fill="#26323a" font-family="ui-monospace, Menlo, monospace">write barrier, sparse-block evacuation, ephemerons, finalisers</text>
+<text x="40" y="560" font-size="15" fill="#6b7780">Flame graph recorded by --profile while the Earley parser in programs/ counts parse trees</text>
+<g transform="translate(34 560) scale(1.1600)" font-family="ui-monospace, Menlo, monospace" font-size="11"><g><title>toplevel 0.5%</title><rect x="10.0" y="752.0" width="4.0" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>lambda:5 0.5%</title><rect x="14.5" y="752.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>lambda:72 0.9%</title><rect x="19.1" y="752.0" width="8.6" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>lambda:12 0.5%</title><rect x="19.1" y="734.0" width="4.0" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>count-nt 0.5%</title><rect x="19.1" y="716.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 0.5%</title><rect x="19.1" y="698.0" width="4.0" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>lambda:38 0.5%</title><rect x="19.1" y="680.0" width="4.0" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>count-seq 0.5%</title><rect x="19.1" y="662.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>count-nt 0.5%</title><rect x="19.1" y="644.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 0.5%</title><rect x="19.1" y="626.0" width="4.0" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>lambda:38 0.5%</title><rect x="19.1" y="608.0" width="4.0" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>count-seq 0.5%</title><rect x="19.1" y="590.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>count-nt 0.5%</title><rect x="19.1" y="572.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 0.5%</title><rect x="19.1" y="554.0" width="4.0" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>lambda:38 0.5%</title><rect x="19.1" y="536.0" width="4.0" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>hash-table-exists? 0.5%</title><rect x="19.1" y="518.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>lambda:82 97.7%</title><rect x="28.1" y="752.0" width="956.8" height="17" rx="2" fill="#e0704a"/><text x="32.1" y="764.5">lambda:82</text></g>
+<g><title>lambda:12 97.2%</title><rect x="28.1" y="734.0" width="952.3" height="17" rx="2" fill="#d95f4b"/><text x="32.1" y="746.5">lambda:12</text></g>
+<g><title>vector-unfold* 1.4%</title><rect x="28.1" y="716.0" width="13.1" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>make-hash-table 0.9%</title><rect x="28.1" y="698.0" width="8.6" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>kind-of 0.5%</title><rect x="28.1" y="680.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>%make 0.5%</title><rect x="37.2" y="698.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>count-nt 47.7%</title><rect x="41.8" y="716.0" width="466.8" height="17" rx="2" fill="#cf5546"/><text x="45.8" y="728.5">count-nt</text></g>
+<g><title>fold 47.7%</title><rect x="41.8" y="698.0" width="466.8" height="17" rx="2" fill="#e0704a"/><text x="45.8" y="710.5">fold</text></g>
+<g><title>lambda:38 47.7%</title><rect x="41.8" y="680.0" width="466.8" height="17" rx="2" fill="#d95f4b"/><text x="45.8" y="692.5">lambda:38</text></g>
+<g><title>count-seq 47.7%</title><rect x="41.8" y="662.0" width="466.8" height="17" rx="2" fill="#eeb866"/><text x="45.8" y="674.5">count-seq</text></g>
+<g><title>count-nt 47.7%</title><rect x="41.8" y="644.0" width="466.8" height="17" rx="2" fill="#cf5546"/><text x="45.8" y="656.5">count-nt</text></g>
+<g><title>fold 44.9%</title><rect x="41.8" y="626.0" width="439.6" height="17" rx="2" fill="#e0704a"/><text x="45.8" y="638.5">fold</text></g>
+<g><title>lambda:38 42.1%</title><rect x="41.8" y="608.0" width="412.4" height="17" rx="2" fill="#d95f4b"/><text x="45.8" y="620.5">lambda:38</text></g>
+<g><title>count-seq 41.2%</title><rect x="41.8" y="590.0" width="403.3" height="17" rx="2" fill="#eeb866"/><text x="45.8" y="602.5">count-seq</text></g>
+<g><title>count-nt 40.7%</title><rect x="41.8" y="572.0" width="398.8" height="17" rx="2" fill="#cf5546"/><text x="45.8" y="584.5">count-nt</text></g>
+<g><title>fold 31.9%</title><rect x="41.8" y="554.0" width="312.6" height="17" rx="2" fill="#e0704a"/><text x="45.8" y="566.5">fold</text></g>
+<g><title>lambda:38 27.3%</title><rect x="41.8" y="536.0" width="267.2" height="17" rx="2" fill="#d95f4b"/><text x="45.8" y="548.5">lambda:38</text></g>
+<g><title>count-seq 25.5%</title><rect x="41.8" y="518.0" width="249.0" height="17" rx="2" fill="#eeb866"/><text x="45.8" y="530.5">count-seq</text></g>
+<g><title>count-nt 23.1%</title><rect x="41.8" y="500.0" width="226.4" height="17" rx="2" fill="#cf5546"/><text x="45.8" y="512.5">count-nt</text></g>
+<g><title>hash-table-set! 0.9%</title><rect x="41.8" y="482.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="41.8" y="464.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>fold 21.8%</title><rect x="50.8" y="482.0" width="212.7" height="17" rx="2" fill="#e0704a"/><text x="54.8" y="494.5">fold</text></g>
+<g><title>lambda:38 19.4%</title><rect x="50.8" y="464.0" width="190.1" height="17" rx="2" fill="#d95f4b"/><text x="54.8" y="476.5">lambda:38</text></g>
+<g><title>count-seq 18.5%</title><rect x="50.8" y="446.0" width="181.0" height="17" rx="2" fill="#eeb866"/><text x="54.8" y="458.5">count-seq</text></g>
+<g><title>count-nt 17.6%</title><rect x="50.8" y="428.0" width="171.9" height="17" rx="2" fill="#cf5546"/><text x="54.8" y="440.5">count-nt</text></g>
+<g><title>fold 16.7%</title><rect x="50.8" y="410.0" width="162.8" height="17" rx="2" fill="#e0704a"/><text x="54.8" y="422.5">fold</text></g>
+<g><title>lambda:38 15.3%</title><rect x="50.8" y="392.0" width="149.2" height="17" rx="2" fill="#d95f4b"/><text x="54.8" y="404.5">lambda:38</text></g>
+<g><title>count-seq 13.4%</title><rect x="50.8" y="374.0" width="131.1" height="17" rx="2" fill="#eeb866"/><text x="54.8" y="386.5">count-seq</text></g>
+<g><title>count-nt 13.0%</title><rect x="50.8" y="356.0" width="126.5" height="17" rx="2" fill="#cf5546"/><text x="54.8" y="368.5">count-nt</text></g>
+<g><title>fold 12.0%</title><rect x="50.8" y="338.0" width="117.5" height="17" rx="2" fill="#e0704a"/><text x="54.8" y="350.5">fold</text></g>
+<g><title>lambda:38 11.1%</title><rect x="50.8" y="320.0" width="108.4" height="17" rx="2" fill="#d95f4b"/><text x="54.8" y="332.5">lambda:38</text></g>
+<g><title>count-seq 10.6%</title><rect x="50.8" y="302.0" width="103.9" height="17" rx="2" fill="#eeb866"/><text x="54.8" y="314.5">count-seq</text></g>
+<g><title>count-nt 10.6%</title><rect x="50.8" y="284.0" width="103.9" height="17" rx="2" fill="#cf5546"/><text x="54.8" y="296.5">count-nt</text></g>
+<g><title>fold 8.8%</title><rect x="50.8" y="266.0" width="85.7" height="17" rx="2" fill="#e0704a"/><text x="54.8" y="278.5">fold</text></g>
+<g><title>lambda:38 6.0%</title><rect x="50.8" y="248.0" width="58.5" height="17" rx="2" fill="#d95f4b"/><text x="54.8" y="260.5">lambda:</text></g>
+<g><title>count-seq 5.6%</title><rect x="50.8" y="230.0" width="53.9" height="17" rx="2" fill="#eeb866"/><text x="54.8" y="242.5">count-s</text></g>
+<g><title>count-nt 5.6%</title><rect x="50.8" y="212.0" width="53.9" height="17" rx="2" fill="#cf5546"/><text x="54.8" y="224.5">count-n</text></g>
+<g><title>filter 0.5%</title><rect x="50.8" y="194.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 4.6%</title><rect x="55.4" y="194.0" width="44.9" height="17" rx="2" fill="#e0704a"/><text x="59.4" y="206.5">fold</text></g>
+<g><title>lambda:38 4.2%</title><rect x="55.4" y="176.0" width="40.3" height="17" rx="2" fill="#d95f4b"/><text x="59.4" y="188.5">lambd</text></g>
+<g><title>count-seq 3.2%</title><rect x="55.4" y="158.0" width="31.3" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>count-nt 3.2%</title><rect x="55.4" y="140.0" width="31.3" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 2.8%</title><rect x="55.4" y="122.0" width="26.7" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>lambda:38 1.9%</title><rect x="55.4" y="104.0" width="17.6" height="17" rx="2" fill="#d95f4b"/></g>
+<g><title>hash-table-exists? 0.5%</title><rect x="55.4" y="86.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>count-seq 0.9%</title><rect x="59.9" y="86.0" width="8.6" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>count-nt 0.5%</title><rect x="59.9" y="68.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>fold 0.5%</title><rect x="59.9" y="50.0" width="4.0" height="17" rx="2" fill="#e0704a"/></g>
+<g><title>rules-for 0.5%</title><rect x="82.6" y="122.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>hash-table-exists? 0.9%</title><rect x="87.1" y="158.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>rules-for 0.5%</title><rect x="100.7" y="194.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>hash-table-ref/default 0.5%</title><rect x="137.0" y="266.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="137.0" y="248.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-set! 0.5%</title><rect x="141.6" y="266.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>rules-for 0.5%</title><rect x="146.1" y="266.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>filter 0.5%</title><rect x="150.6" y="266.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>hash-table-exists? 0.5%</title><rect x="155.2" y="302.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-set! 0.5%</title><rect x="168.8" y="338.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>filter 0.5%</title><rect x="173.3" y="338.0" width="4.0" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>lambda:6 0.5%</title><rect x="173.3" y="320.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-exists? 1.9%</title><rect x="182.4" y="374.0" width="17.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 1.9%</title><rect x="182.4" y="356.0" width="17.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 0.5%</title><rect x="214.2" y="410.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="214.2" y="392.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-set! 0.5%</title><rect x="218.7" y="410.0" width="4.0" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="218.7" y="392.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-exists? 0.9%</title><rect x="232.3" y="446.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 0.9%</title><rect x="232.3" y="428.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="232.3" y="410.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>rules-for 0.5%</title><rect x="264.1" y="482.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>nonterminal? 0.5%</title><rect x="268.6" y="500.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-exists? 1.9%</title><rect x="291.3" y="518.0" width="17.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 1.9%</title><rect x="291.3" y="500.0" width="17.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>filter 5.6%</title><rect x="354.8" y="554.0" width="53.9" height="17" rx="2" fill="#cf5546"/><text x="358.8" y="566.5">filter</text></g>
+<g><title>lambda:6 0.9%</title><rect x="354.8" y="536.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>rules-for 0.9%</title><rect x="409.3" y="554.0" width="8.6" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>hash-table-ref/default 1.4%</title><rect x="418.3" y="554.0" width="13.1" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.9%</title><rect x="418.3" y="536.0" width="8.6" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-set! 0.9%</title><rect x="431.9" y="554.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="431.9" y="536.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-exists? 0.9%</title><rect x="445.6" y="590.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 0.9%</title><rect x="445.6" y="572.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>table-of 0.5%</title><rect x="445.6" y="554.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>filter 0.9%</title><rect x="481.9" y="626.0" width="8.6" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>hash-table-ref/default 0.9%</title><rect x="490.9" y="626.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>native? 0.5%</title><rect x="490.9" y="608.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>table-of 0.5%</title><rect x="495.5" y="608.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>hash-table-set! 0.9%</title><rect x="500.0" y="626.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>for-each 38.4%</title><rect x="509.1" y="716.0" width="376.1" height="17" rx="2" fill="#eaa257"/><text x="513.1" y="728.5">for-each</text></g>
+<g><title>lambda:51 5.1%</title><rect x="509.1" y="698.0" width="49.4" height="17" rx="2" fill="#eaa257"/><text x="513.1" y="710.5">lambda</text></g>
+<g><title>next-symbol 1.4%</title><rect x="509.1" y="680.0" width="13.1" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>add! 9.7%</title><rect x="559.0" y="698.0" width="94.8" height="17" rx="2" fill="#cf5546"/><text x="563.0" y="710.5">add!</text></g>
+<g><title>hash-table-exists? 2.3%</title><rect x="559.0" y="680.0" width="22.2" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-ref/default 0.9%</title><rect x="559.0" y="662.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>hash-table-set! 6.0%</title><rect x="581.7" y="680.0" width="58.5" height="17" rx="2" fill="#eaa257"/><text x="585.7" y="692.5">hash-ta</text></g>
+<g><title>native? 0.5%</title><rect x="581.7" y="662.0" width="4.0" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>lambda:55 6.5%</title><rect x="654.3" y="698.0" width="63.0" height="17" rx="2" fill="#e0704a"/><text x="658.3" y="710.5">lambda:5</text></g>
+<g><title>lambda:57 1.4%</title><rect x="717.8" y="698.0" width="13.1" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>filter 4.2%</title><rect x="885.6" y="716.0" width="40.3" height="17" rx="2" fill="#cf5546"/><text x="889.6" y="728.5">filte</text></g>
+<g><title>lambda:6 2.8%</title><rect x="885.6" y="698.0" width="26.7" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>rules-for 0.5%</title><rect x="926.5" y="716.0" width="4.0" height="17" rx="2" fill="#eeb866"/></g>
+<g><title>add! 0.9%</title><rect x="931.0" y="716.0" width="8.6" height="17" rx="2" fill="#cf5546"/></g>
+<g><title>hash-table-set! 0.9%</title><rect x="931.0" y="698.0" width="8.6" height="17" rx="2" fill="#eaa257"/></g>
+<g><title>nonterminal? 0.9%</title><rect x="940.1" y="716.0" width="8.6" height="17" rx="2" fill="#e68a4f"/></g>
+<g><title>next-symbol 0.9%</title><rect x="949.2" y="716.0" width="8.6" height="17" rx="2" fill="#e68a4f"/></g>
+</g></svg>
