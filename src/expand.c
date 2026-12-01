@@ -77,7 +77,7 @@ Node *node_seq(int n, Node **k, uint32_t loc) {
   if (n == 0) return node_const(V_UNSPEC);
   if (n == 1) return k[0];
   Node *s = new_node(N_SEQ, n, loc);
-  memcpy(s->kids, k, (size_t)n * sizeof *k);
+  if (n) memcpy(s->kids, k, (size_t)n * sizeof *k);
   return s;
 }
 Node *node_call(Node *f, int n, Node **args, uint32_t loc) {
@@ -116,7 +116,7 @@ static Node *node_let(Var **vars, Node **inits, int nv, Node *body, uint32_t loc
   Node *n = new_node(N_LET, nv + 1, loc);
   n->vars = vars;
   n->nvars = nv;
-  memcpy(n->kids, inits, (size_t)nv * sizeof *inits);
+  if (nv) memcpy(n->kids, inits, (size_t)nv * sizeof *inits);
   n->kids[nv] = body;
   return n;
 }

@@ -80,7 +80,7 @@ static Node *beta(Node *lam, Node **args, uint32_t loc) {
   Node *let = new_node(N_LET, lam->nvars + 1, loc);
   let->vars = lam->vars;
   let->nvars = lam->nvars;
-  memcpy(let->kids, args, (size_t)lam->nvars * sizeof *args);
+  if (lam->nvars) memcpy(let->kids, args, (size_t)lam->nvars * sizeof *args);
   let->kids[lam->nvars] = lam->kids[0];
   return let;
 }
@@ -159,7 +159,7 @@ static Node *simplify_call(Node *n) {
     if (!(p->flags & PF_SPECIAL) && argc >= p->min && (p->max < 0 || argc <= p->max)) {
       Node *c = new_node(N_PRIM, argc, n->loc);
       c->prim = idx;
-      memcpy(c->kids, n->kids + 1, (size_t)argc * sizeof *c->kids);
+      if (argc) memcpy(c->kids, n->kids + 1, (size_t)argc * sizeof *c->kids);
       changed = true;
       return simplify_prim(c);
     }
@@ -218,7 +218,7 @@ static Node *simplify_let(Node *n) {
     Node *let = new_node(N_LET, keep + 1, n->loc);
     let->vars = n->vars;
     let->nvars = keep;
-    memcpy(let->kids, n->kids, (size_t)keep * sizeof *n->kids);
+    if (keep) memcpy(let->kids, n->kids, (size_t)keep * sizeof *n->kids);
     let->kids[keep] = body;
     n = let;
     if (ne) {

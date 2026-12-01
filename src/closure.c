@@ -85,7 +85,7 @@ static void add_args(Node *n, Node *fix, Var **fv, int nfv) {
   for (int i = 0; i < fix->nvars; i++)
     if (fix->vars[i] == n->kids[0]->var) {
       Node **k = ast_alloc((size_t)(n->n + nfv) * sizeof *k);
-      memcpy(k, n->kids, (size_t)n->n * sizeof *k);
+      if (n->n) memcpy(k, n->kids, (size_t)n->n * sizeof *k);
       for (int j = 0; j < nfv; j++) k[n->n + j] = node_local(fv[j], n->loc);
       n->kids = k;
       n->n += nfv;
@@ -104,7 +104,7 @@ static void lift(Node *fix) {
   if (check_known(fix, fix) < 0) return;
   /* free variables of the whole group */
   Node *group = new_node(N_SEQ, nv, 0);
-  memcpy(group->kids, fix->kids, (size_t)nv * sizeof *fix->kids);
+  if (nv) memcpy(group->kids, fix->kids, (size_t)nv * sizeof *fix->kids);
   Var **all, **fv;
   int n = free_vars(group, &all), nfv = 0;
   fv = ast_alloc((size_t)(n + 1) * sizeof *fv);
@@ -208,7 +208,7 @@ static Node *split_let(Node *n) {
   Node *let = new_node(N_LET, plain + 1, n->loc);
   let->vars = pv;
   let->nvars = plain;
-  memcpy(let->kids, pk, (size_t)plain * sizeof *pk);
+  if (plain) memcpy(let->kids, pk, (size_t)plain * sizeof *pk);
   let->kids[plain] = body;
   return let;
 }
